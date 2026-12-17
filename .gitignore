@@ -1,0 +1,29 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+
+# Downloaded reference repositories
+references/
+
+# Large computational data
+runs/
+
+# Python caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.key
+
+# macOS
+.DS_Store
