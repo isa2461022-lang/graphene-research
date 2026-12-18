@@ -1,0 +1,5 @@
+&BANDS
+  prefix = 'lic6'
+  outdir = './tmp_bands'
+  filband = 'bands.dat'
+/

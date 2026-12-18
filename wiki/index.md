@@ -1,5 +1,15 @@
-# Graphene research knowledge
+# Graphene Research Knowledge
 
-Start with [[graphene]], [[dirac-point]], [[band-structure]], [[density-of-states]], [[qe-runs]].
+## Superconductivity in lithium-decorated graphene
 
-This page is a template; it contains no simulated results.
+- [[superconductivity/index|Superconductivity index]]
+- [[superconductivity/research-results|Research results and evidence audit]]
+- [[superconductivity/pristine-graphene|Pristine Graphene]]
+- [[superconductivity/bulk-lic6|Bulk LiC6]]
+- [[superconductivity/monolayer-lic6|Monolayer LiC6]]
+- [[superconductivity/interlayer-state|Interlayer State]]
+- [[superconductivity/quantum-confinement|Quantum Confinement]]
+- [[superconductivity/phonon|Phonon]]
+- [[superconductivity/electron-phonon-coupling|Electron–Phonon Coupling]]
+- [[superconductivity/allen-dynes-formula|Allen–Dynes Formula]]
+- [[superconductivity/superconducting-critical-temperature|Superconducting Critical Temperature]]
